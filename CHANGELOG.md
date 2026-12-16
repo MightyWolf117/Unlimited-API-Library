@@ -7,6 +7,9 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ## [1.0.0] - 2026-12-16
 
+### Empaquetado y Marca (`CurseForge / NeoForge`)
+- Incorporado el logotipo oficial de la librería en [logo.png](file:///e:/Mods%20neoforge/Unlimited/src/main/resources/assets/unlimited/logo.png) y enlazado en [neoforge.mods.toml](file:///e:/Mods%20neoforge/Unlimited/src/main/templates/META-INF/neoforge.mods.toml) (`logoFile="assets/unlimited/logo.png"`, `logoBlur=false`) para su visualización en el menú de Mods y distribución en CurseForge (`build/libs/unlimited-1.0.0.jar`).
+
 ### Ajustes de Viewmodel / Retroceso en Primera Persona y Animaciones de Postura del Jugador
 - **Ajustes Persistentes de Arma y Retroceso (`WeaponViewmodelSettings`, `ViewmodelConfigHandler`, `WeaponViewmodelScreen`)**:
   - [WeaponViewmodelSettings.java](file:///e:/Mods%20neoforge/Unlimited/src/main/java/com/unlimited/client/ui/WeaponViewmodelSettings.java) y [ViewmodelConfigHandler.java](file:///e:/Mods%20neoforge/Unlimited/src/main/java/com/unlimited/client/handler/ViewmodelConfigHandler.java): configuración persistente en `config/unlimited-viewmodel.json` (global y por modelo) de altura (`offsetY`), horizontal (`offsetX`), profundidad (`offsetZ`), inclinación (`pitchDeg`/`yawDeg`), escala, intensidad de retroceso y caída/elevación vertical durante el retroceso (`recoilDropAmount`).
