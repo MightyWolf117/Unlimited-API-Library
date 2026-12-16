@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.unlimited.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AttributeMapMixin",
+    "CombatRulesMixin",
+    "PlayerAttackMixin",
+    "RangedAttributeMixin"
+  ],
+  "client": [
+    "client.HumanoidModelMixin",
+    "client.LayerDefinitionsMixin",
+    "client.OptionsSubScreenMixin",
+    "client.SlotMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
